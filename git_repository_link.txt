@@ -1,0 +1,14 @@
+Git Repository Link for Assignment 1 - ITPM
+
+Repository URL: https://github.com/shamalkijay/itpm-assi-1.git
+
+Repository Status: Public (accessible for marking)
+
+Contents:
+- test_automation.py (Main automation script)
+- Assignment_1_-_Test_cases.xlsx (Completed test cases with results)
+- README.md (Installation and usage instructions)
+- requirements.txt (Python dependencies)
+- .gitignore (Git ignore file)
+
+Note: The repository contains all required files for Assignment 1 - Transliteration Accuracy Testing (Option 1)
