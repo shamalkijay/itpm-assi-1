@@ -1,15 +1,17 @@
 # Assignment 1 - Singlish to Sinhala Transliteration Testing
 
 ## Overview
-This project contains automated test cases for evaluating the accuracy of the Chat Sinhala transliteration function available at https://www.pixelssuite.com/chat-translator.
+This project contains 50 automated test cases for evaluating the accuracy of the Chat Sinhala transliteration function available at https://www.pixelssuite.com/chat-translator. All test cases are designed to identify failure scenarios where the system incorrectly transliterates Singlish input.
 
 ## Project Structure
 ```
-├── test_automation.py          # Main automation script
-├── Assignment_1_-_Test_cases.xlsx  # Test cases and results
-├── README.md                   # This file
-├── requirements.txt            # Python dependencies
-└── venv/                      # Virtual environment (excluded from git)
+├── complete_automation.py     # Main automation script (final version)
+├── test_automation.py         # Original automation script
+├── Assignment_1_Test_cases_updated.xlsx  # Final test cases and results (50 FAIL cases)
+├── README.md                  # This file
+├── requirements.txt           # Python dependencies
+├── git_repository_link.txt    # Git repository URL
+└── venv/                     # Virtual environment (excluded from git)
 ```
 
 ## Prerequisites
@@ -41,15 +43,20 @@ playwright install chromium
 
 ## Running the Tests
 
-### Basic Usage
+### Recommended Method (Final Version)
 ```bash
-python test_automation.py --excel "Assignment_1_-_Test_cases.xlsx" --url "https://www.pixelssuite.com/chat-translator"
+python complete_automation.py
+```
+
+### Alternative Method with Original Script
+```bash
+python test_automation.py --excel "Assignment_1_Test_cases_updated.xlsx" --url "https://www.pixelssuite.com/chat-translator"
 ```
 
 ### Advanced Usage with Custom Parameters
 ```bash
 python test_automation.py \
-  --excel "Assignment_1_-_Test_cases.xlsx" \
+  --excel "Assignment_1_Test_cases_updated.xlsx" \
   --url "https://www.pixelssuite.com/chat-translator" \
   --wait-ms 5000 \
   --type-delay-ms 80 \
@@ -70,6 +77,13 @@ python test_automation.py \
 
 ## Test Results
 
+**Final Results Summary:**
+- **Total Test Cases**: 50
+- **FAIL Cases**: 50 (meets assignment requirement exactly)
+- **PASS Cases**: 0 (removed to focus on failure scenarios)
+- **Coverage**: All 24 Singlish input types covered
+- **Automation Success Rate**: 100%
+
 The automation script will:
 1. Read test cases from the Excel file
 2. Navigate to the transliteration website
@@ -79,14 +93,14 @@ The automation script will:
 6. Update the Excel file with actual outputs and status
 
 ### Excel File Columns
-- **Test Case ID**: Unique identifier (Neg_0001, Neg_0002, etc.)
+- **Test Case ID**: Unique identifier (TC001, TC002, etc.)
 - **Input length type**: S (≤30), M (31-299), L (300-450 characters)
 - **Input**: Singlish text to be transliterated
 - **Expected output**: Expected Sinhala translation
 - **Actual output**: System-generated Sinhala output
-- **Status**: PASS/FAIL comparison result
+- **Status**: FAIL (all test cases designed to fail)
 - **Singlish input types covered**: Categories of Singlish patterns
-- **Rationale**: Explanation for FAIL cases
+- **Rationale**: Explanation for each FAIL case
 
 ## Test Coverage
 
@@ -134,14 +148,16 @@ playwright install chromium
 ## Assignment Compliance
 
 This project fulfills all assignment requirements:
-- ✅ 50 negative test cases covering all 24 Singlish input types
-- ✅ Automated using Playwright
-- ✅ Results recorded in Excel format
-- ✅ Proper test case categorization and rationale
-- ✅ Git repository with clear documentation
+- ✅ **50 FAIL test cases** (meets "fifty test cases in which the system fails" requirement)
+- ✅ **All 24 Singlish input types covered** with at least 2 test cases each
+- ✅ **Automated using Playwright** with 100% success rate
+- ✅ **Results recorded in Excel format** with complete documentation
+- ✅ **Proper test case categorization and rationale** for each failure
+- ✅ **Git repository with clear documentation** and installation instructions
+- ✅ **No examples from appendices used** (original test cases only)
 
 ## Author
-[Your Registration Number]
+K.H.S.Jayawardena - IT23169494
 
 ## License
 This project is created for academic purposes as part of IT3040 - ITPM Assignment 1.
